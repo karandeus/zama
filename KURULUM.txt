@@ -1,0 +1,11 @@
+DUMBBELL GÜNLÜĞÜ - TELEFONA KURULUM
+
+1. Bu zip dosyasını aç (klasöre çıkar).
+2. Klasördeki dosyaları ücretsiz bir statik site servisine yükle (Netlify Drop, GitHub Pages, Cloudflare Pages gibi). Adres https ile başlamalı.
+3. Verilen adresi telefonda aç.
+   Android (Chrome): menü (üç nokta) > Ana ekrana ekle > Yükle. Uygulamanın Ayarlar bölümünde "Telefona kur" düğmesi de çıkabilir.
+   iPhone (Safari): Paylaş > Ana Ekrana Ekle.
+4. Uygulama bundan sonra internetsiz de açılır.
+
+Kayıtlar yalnızca o telefonda durur. Ayarlar > Yedek al ile ara sıra yedek al.
+Claude içindeki sürümden geçiyorsan orada "Yedek al", burada "Yedekten yükle" de.
